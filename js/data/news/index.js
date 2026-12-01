@@ -13,3 +13,4 @@ NEWS_DAYS.push({ d: "2026-11-27", n: 20, title: "Colapso del muelle de Pacifica,
 NEWS_DAYS.push({ d: "2026-11-28", n: 20, title: "Ride The Future, Rip Curl y Bluestar, surf park medō, aperturas en Utah y Montana, precios en Ischgl, caída del Nasdaq y centros de datos" });
 NEWS_DAYS.push({ d: "2026-11-29", n: 20, title: "Mavericks, O'Neill y DSRT Surf, precios de Epic Pass y forfaits en Murtal, resultados de Nvidia y reglas de exportación de chips" });
 NEWS_DAYS.push({ d: "2026-11-30", n: 20, title: "Eddie Aikau, Surfers Cove, Surf Ranch, forfaits en Arlberg y Schladming, Crystal Mountain, Huang en Nvidia y Anthropic en bolsa" });
+NEWS_DAYS.push({ d: "2026-12-01", n: 20, title: "Muelle de Pacifica, Pipe Masters, Rip Curl, pases Epic/Ikon y antimonopolio, forfaits en Vorarlberg, Nvidia-China, aranceles a chips y electricidad" });
