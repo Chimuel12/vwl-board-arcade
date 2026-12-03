@@ -15,3 +15,4 @@ NEWS_DAYS.push({ d: "2026-11-29", n: 20, title: "Mavericks, O'Neill y DSRT Surf,
 NEWS_DAYS.push({ d: "2026-11-30", n: 20, title: "Eddie Aikau, Surfers Cove, Surf Ranch, forfaits en Arlberg y Schladming, Crystal Mountain, Huang en Nvidia y Anthropic en bolsa" });
 NEWS_DAYS.push({ d: "2026-12-01", n: 20, title: "Muelle de Pacifica, Pipe Masters, Rip Curl, pases Epic/Ikon y antimonopolio, forfaits en Vorarlberg, Nvidia-China, aranceles a chips y electricidad" });
 NEWS_DAYS.push({ d: "2026-12-02", n: 20, title: "Ride The Future, medō y Surfers Cove, precios de forfaits (ADAC, Tahoe, Schladming), antimonopolio Epic/Ikon, capex de Alphabet, OpenAI y Nvidia-China" });
+NEWS_DAYS.push({ d: "2026-12-03", n: 20, title: "Wellenpools en Búzios, Santa Monica y Redondo Beach, forfaits en Semmering, Kasberg y SkiWelt, disputa de Vail Resorts, Huang en el Congreso, Marvell y salida a bolsa de Anthropic" });
