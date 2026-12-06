@@ -18,3 +18,4 @@ NEWS_DAYS.push({ d: "2026-12-02", n: 20, title: "Ride The Future, medō y Surfer
 NEWS_DAYS.push({ d: "2026-12-03", n: 20, title: "Wellenpools en Búzios, Santa Monica y Redondo Beach, forfaits en Semmering, Kasberg y SkiWelt, disputa de Vail Resorts, Huang en el Congreso, Marvell y salida a bolsa de Anthropic" });
 NEWS_DAYS.push({ d: "2026-12-04", n: 20, title: "Cierre de Beacon's Beach, Abu Dhabi de la WSL, piscina ES48 en Búzios, precios en Friuli y Fellhorn, El Niño, Broadcom, capex de Big Tech y Nvidia" });
 NEWS_DAYS.push({ d: "2026-12-05", n: 20, title: "Manokwari Pro cancelado, El Niño en Laguna Beach, Eddie Aikau, forfaits en Chamonix y Aspen, ley de red para centros de datos, Bloom, Infineon y OpenAI" });
+NEWS_DAYS.push({ d: "2026-12-06", n: 20, title: "Pipe Masters, Surfers Cove, pases Epic y Vail, forfaits en Abetone y Feldberg, retraso del 10-Q de Nvidia, caída de Microsoft y capacidad en PJM" });
