@@ -21,3 +21,4 @@ NEWS_DAYS.push({ d: "2026-12-05", n: 20, title: "Manokwari Pro cancelado, El Ni�
 NEWS_DAYS.push({ d: "2026-12-06", n: 20, title: "Pipe Masters, Surfers Cove, pases Epic y Vail, forfaits en Abetone y Feldberg, retraso del 10-Q de Nvidia, caída de Microsoft y capacidad en PJM" });
 NEWS_DAYS.push({ d: "2026-12-07", n: 20, title: "Eddie Aikau y surf de SoCal, DSRT Surf, precios de forfaits (Zugspitze, Sölden, Ikon, Aspen), ingresos de OpenAI, Nvidia en China, TSMC Arizona y centro de datos de Ohio" });
 NEWS_DAYS.push({ d: "2026-12-08", n: 20, title: "O'Neill y Authentic, Tilly's, Cabo Real, Pipe Masters, forfaits en Baviera, Sölden y Epic Pass, subida de la Fed, Broadcom, Nvidia y bolsa de Anthropic" });
+NEWS_DAYS.push({ d: "2026-12-09", n: 20, title: "Pipe Masters, Zumiez y Surfers Cove, forfaits en Arlberg, Dolomitas, Tahoe y Bridger Bowl, restricciones a Nvidia, aranceles a chips y capex de IA" });
