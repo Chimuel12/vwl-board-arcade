@@ -22,3 +22,4 @@ NEWS_DAYS.push({ d: "2026-12-06", n: 20, title: "Pipe Masters, Surfers Cove, pas
 NEWS_DAYS.push({ d: "2026-12-07", n: 20, title: "Eddie Aikau y surf de SoCal, DSRT Surf, precios de forfaits (Zugspitze, Sölden, Ikon, Aspen), ingresos de OpenAI, Nvidia en China, TSMC Arizona y centro de datos de Ohio" });
 NEWS_DAYS.push({ d: "2026-12-08", n: 20, title: "O'Neill y Authentic, Tilly's, Cabo Real, Pipe Masters, forfaits en Baviera, Sölden y Epic Pass, subida de la Fed, Broadcom, Nvidia y bolsa de Anthropic" });
 NEWS_DAYS.push({ d: "2026-12-09", n: 20, title: "Pipe Masters, Zumiez y Surfers Cove, forfaits en Arlberg, Dolomitas, Tahoe y Bridger Bowl, restricciones a Nvidia, aranceles a chips y capex de IA" });
+NEWS_DAYS.push({ d: "2026-12-10", n: 20, title: "Surfparks en Brasil, Santa Monica y Redondo, forfaits (ADAC, Dolomitas, Aspen), Braunwald, Broadcom, aranceles a Nvidia y centros de datos en Texas" });
