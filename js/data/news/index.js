@@ -24,3 +24,4 @@ NEWS_DAYS.push({ d: "2026-12-08", n: 20, title: "O'Neill y Authentic, Tilly's, C
 NEWS_DAYS.push({ d: "2026-12-09", n: 20, title: "Pipe Masters, Zumiez y Surfers Cove, forfaits en Arlberg, Dolomitas, Tahoe y Bridger Bowl, restricciones a Nvidia, aranceles a chips y capex de IA" });
 NEWS_DAYS.push({ d: "2026-12-10", n: 20, title: "Surfparks en Brasil, Santa Monica y Redondo, forfaits (ADAC, Dolomitas, Aspen), Braunwald, Broadcom, aranceles a Nvidia y centros de datos en Texas" });
 NEWS_DAYS.push({ d: "2026-12-11", n: 20, title: "Derrumbe en Windansea, Surf Expo, Pipe Masters y descuentos en tiendas de surf, forfaits en Chamonix, Epic Pass, Monarch y Big Sky, Nvidia, Broadcom, memoria RAM y capex de Oracle" });
+NEWS_DAYS.push({ d: "2026-12-12", n: 20, title: "Pipe Masters, Rip Curl y wave pool de Cabo Real, forfaits en Arlberg, Epic/Ikon, Palisades y Heavenly, Broadcom, subida de la Fed y exportaciones de Nvidia" });
