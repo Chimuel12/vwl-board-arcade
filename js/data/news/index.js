@@ -26,3 +26,4 @@ NEWS_DAYS.push({ d: "2026-12-10", n: 20, title: "Surfparks en Brasil, Santa Moni
 NEWS_DAYS.push({ d: "2026-12-11", n: 20, title: "Derrumbe en Windansea, Surf Expo, Pipe Masters y descuentos en tiendas de surf, forfaits en Chamonix, Epic Pass, Monarch y Big Sky, Nvidia, Broadcom, memoria RAM y capex de Oracle" });
 NEWS_DAYS.push({ d: "2026-12-12", n: 20, title: "Pipe Masters, Rip Curl y wave pool de Cabo Real, forfaits en Arlberg, Epic/Ikon, Palisades y Heavenly, Broadcom, subida de la Fed y exportaciones de Nvidia" });
 NEWS_DAYS.push({ d: "2026-12-13", n: 20, title: "Zumiez y Endless Surf en Búzios, Pipe Masters, forfaits en Dolomiti Superski y Jay Peak, escasez de nieve y agua, controles a Nvidia y previsiones de gasto en IA de UBS" });
+NEWS_DAYS.push({ d: "2026-12-14", n: 20, title: "Tasa turística de Bali y Nazaré, wave pool DSRT Surf, nieve artificial en Austria, aranceles a snowboards, centros de datos en Alemania, chips de memoria y multas DMA a Google" });
