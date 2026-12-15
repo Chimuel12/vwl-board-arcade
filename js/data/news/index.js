@@ -27,3 +27,4 @@ NEWS_DAYS.push({ d: "2026-12-11", n: 20, title: "Derrumbe en Windansea, Surf Exp
 NEWS_DAYS.push({ d: "2026-12-12", n: 20, title: "Pipe Masters, Rip Curl y wave pool de Cabo Real, forfaits en Arlberg, Epic/Ikon, Palisades y Heavenly, Broadcom, subida de la Fed y exportaciones de Nvidia" });
 NEWS_DAYS.push({ d: "2026-12-13", n: 20, title: "Zumiez y Endless Surf en Búzios, Pipe Masters, forfaits en Dolomiti Superski y Jay Peak, escasez de nieve y agua, controles a Nvidia y previsiones de gasto en IA de UBS" });
 NEWS_DAYS.push({ d: "2026-12-14", n: 20, title: "Tasa turística de Bali y Nazaré, wave pool DSRT Surf, nieve artificial en Austria, aranceles a snowboards, centros de datos en Alemania, chips de memoria y multas DMA a Google" });
+NEWS_DAYS.push({ d: "2026-12-15", n: 20, title: "Hurley pasa a O5 Group, Puma y Bluestar/KMD (Rip Curl), wave pool Surfers Cove, forfaits y pases Vail, Sun Valley y Aspen, Oracle, Broadcom, multa DMA a Google y tipos del BCE" });
