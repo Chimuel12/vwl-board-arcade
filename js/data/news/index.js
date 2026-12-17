@@ -29,3 +29,4 @@ NEWS_DAYS.push({ d: "2026-12-13", n: 20, title: "Zumiez y Endless Surf en Búzio
 NEWS_DAYS.push({ d: "2026-12-14", n: 20, title: "Tasa turística de Bali y Nazaré, wave pool DSRT Surf, nieve artificial en Austria, aranceles a snowboards, centros de datos en Alemania, chips de memoria y multas DMA a Google" });
 NEWS_DAYS.push({ d: "2026-12-15", n: 20, title: "Hurley pasa a O5 Group, Puma y Bluestar/KMD (Rip Curl), wave pool Surfers Cove, forfaits y pases Vail, Sun Valley y Aspen, Oracle, Broadcom, multa DMA a Google y tipos del BCE" });
 NEWS_DAYS.push({ d: "2026-12-16", n: 20, title: "WSL Champion of the Earth, Perth Surf Park y Pipe Masters, forfaits en Alemania, Karkogel y Loveland, garantía de Nvidia a OpenAI, Aurora, arancel al polisilicio y Micron" });
+NEWS_DAYS.push({ d: "2026-12-17", n: 20, title: "Wave pools en Madrid y Óbidos, Pipe Masters, forfaits en Arlberg y Suiza, nieve artificial, Epic Pass, resultados y exportaciones de Nvidia y precios de DRAM" });
