@@ -31,3 +31,4 @@ NEWS_DAYS.push({ d: "2026-12-15", n: 20, title: "Hurley pasa a O5 Group, Puma y 
 NEWS_DAYS.push({ d: "2026-12-16", n: 20, title: "WSL Champion of the Earth, Perth Surf Park y Pipe Masters, forfaits en Alemania, Karkogel y Loveland, garantía de Nvidia a OpenAI, Aurora, arancel al polisilicio y Micron" });
 NEWS_DAYS.push({ d: "2026-12-17", n: 20, title: "Wave pools en Madrid y Óbidos, Pipe Masters, forfaits en Arlberg y Suiza, nieve artificial, Epic Pass, resultados y exportaciones de Nvidia y precios de DRAM" });
 NEWS_DAYS.push({ d: "2026-12-18", n: 20, title: "Tormenta en California, M&A y Rip Curl (KMD), Wild Waves, forfaits en Schladming, nieve en Alta y Andorra, Micron, Anthropic/Nvidia, aranceles 301 y BCE" });
+NEWS_DAYS.push({ d: "2026-12-19", n: 20, title: "Make A Wave de SurfAid, SURFTOWN, Patagonia en Costa Mesa, WSL Abu Dhabi, Willamette Pass, nieve en Suiza, forfaits del Arlberg, Bayern, Nvidia/OpenAI, BCE y chip Jalapeño" });
