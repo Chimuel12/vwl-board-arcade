@@ -35,3 +35,4 @@ NEWS_DAYS.push({ d: "2026-12-19", n: 20, title: "Make A Wave de SurfAid, SURFTOW
 NEWS_DAYS.push({ d: "2026-12-20", n: 20, title: "Surfpark en Santa Monica, medō, Kinetic H&E, pases Epic y Vail, Mt. Baker y Oregon, Oracle, deuda de chips, Nvidia en China y ley MATCH/ASML" });
 NEWS_DAYS.push({ d: "2026-12-21", n: 20, title: "Surf park Britannia, Santa Cruz, Jolyn, Gold Coast Open, Dolomiti Superski, Epic Pass, falta de nieve, Apple/Micron, Goldman y Anthropic" });
 NEWS_DAYS.push({ d: "2026-12-22", n: 20, title: "Tahoe Tessie, Pipe Masters, Surfers Cove, forfaits en Arlberg, Epic Pass de Vail, nieve artificial, aranceles, Nvidia, centros de datos, Micron y DMA" });
+NEWS_DAYS.push({ d: "2026-12-23", n: 20, title: "Hurley/O5 y Nike, premios del Pipe Masters, Vail Resorts, forfaits en Kitzbühel y Sölden, nieve en Cairngorm, rating de Nvidia, ley de exportación de chips y Nscale/Anthropic" });
