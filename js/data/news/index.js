@@ -37,3 +37,4 @@ NEWS_DAYS.push({ d: "2026-12-21", n: 20, title: "Surf park Britannia, Santa Cruz
 NEWS_DAYS.push({ d: "2026-12-22", n: 20, title: "Tahoe Tessie, Pipe Masters, Surfers Cove, forfaits en Arlberg, Epic Pass de Vail, nieve artificial, aranceles, Nvidia, centros de datos, Micron y DMA" });
 NEWS_DAYS.push({ d: "2026-12-23", n: 20, title: "Hurley/O5 y Nike, premios del Pipe Masters, Vail Resorts, forfaits en Kitzbühel y Sölden, nieve en Cairngorm, rating de Nvidia, ley de exportación de chips y Nscale/Anthropic" });
 NEWS_DAYS.push({ d: "2026-12-24", n: 20, title: "Pipe Masters, Surf Expo y Surfers Cove, forfaits en Damüls y Postalm, cierres de Graukogel y Braunwald, Alterra, red eléctrica de Texas, Micron y ley de exportación de chips" });
+NEWS_DAYS.push({ d: "2026-12-25", n: 20, title: "Surfers Cove, Pipe Masters y Surf Expo, forfaits en Feldberg, Suiza y Rusutsu, Mount Snow, Amer Sports y aranceles, Nvidia en China, centros de datos y gasto en IA" });
