@@ -39,3 +39,4 @@ NEWS_DAYS.push({ d: "2026-12-23", n: 20, title: "Hurley/O5 y Nike, premios del P
 NEWS_DAYS.push({ d: "2026-12-24", n: 20, title: "Pipe Masters, Surf Expo y Surfers Cove, forfaits en Damüls y Postalm, cierres de Graukogel y Braunwald, Alterra, red eléctrica de Texas, Micron y ley de exportación de chips" });
 NEWS_DAYS.push({ d: "2026-12-25", n: 20, title: "Surfers Cove, Pipe Masters y Surf Expo, forfaits en Feldberg, Suiza y Rusutsu, Mount Snow, Amer Sports y aranceles, Nvidia en China, centros de datos y gasto en IA" });
 NEWS_DAYS.push({ d: "2026-12-26", n: 20, title: "Floating Wave Hamburg e indoor en Ebikon, Surfers Cove, Telluride, precios de forfaits, Burton y aranceles, moratoria de centros de datos y inversiones de Nvidia" });
+NEWS_DAYS.push({ d: "2026-12-27", n: 20, title: "Austin Surf Club y Palm Valley, Nike y Endless Surf, Mt. Baker, costa este de EE. UU., forfaits en Ochsenkopf, Nvidia/Emerald AI y regla de Comercio sobre chips para China" });
