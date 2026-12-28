@@ -40,3 +40,4 @@ NEWS_DAYS.push({ d: "2026-12-24", n: 20, title: "Pipe Masters, Surf Expo y Surfe
 NEWS_DAYS.push({ d: "2026-12-25", n: 20, title: "Surfers Cove, Pipe Masters y Surf Expo, forfaits en Feldberg, Suiza y Rusutsu, Mount Snow, Amer Sports y aranceles, Nvidia en China, centros de datos y gasto en IA" });
 NEWS_DAYS.push({ d: "2026-12-26", n: 20, title: "Floating Wave Hamburg e indoor en Ebikon, Surfers Cove, Telluride, precios de forfaits, Burton y aranceles, moratoria de centros de datos y inversiones de Nvidia" });
 NEWS_DAYS.push({ d: "2026-12-27", n: 20, title: "Austin Surf Club y Palm Valley, Nike y Endless Surf, Mt. Baker, costa este de EE. UU., forfaits en Ochsenkopf, Nvidia/Emerald AI y regla de Comercio sobre chips para China" });
+NEWS_DAYS.push({ d: "2026-12-28", n: 20, title: "Surf Lakes, Wild Waves, empleo en wave pools, ES48 en Búzios, Redondo Beach, forfaits, Epic/Ikon y antimonopolio, Nvidia y SpaceX/Bloom" });
