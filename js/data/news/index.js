@@ -42,3 +42,4 @@ NEWS_DAYS.push({ d: "2026-12-26", n: 20, title: "Floating Wave Hamburg e indoor 
 NEWS_DAYS.push({ d: "2026-12-27", n: 20, title: "Austin Surf Club y Palm Valley, Nike y Endless Surf, Mt. Baker, costa este de EE. UU., forfaits en Ochsenkopf, Nvidia/Emerald AI y regla de Comercio sobre chips para China" });
 NEWS_DAYS.push({ d: "2026-12-28", n: 20, title: "Surf Lakes, Wild Waves, empleo en wave pools, ES48 en Búzios, Redondo Beach, forfaits, Epic/Ikon y antimonopolio, Nvidia y SpaceX/Bloom" });
 NEWS_DAYS.push({ d: "2026-12-29", n: 20, title: "Hurley/O5 Group y Nike (Q2), Brasil Surfe Clube, Magic Pass y precios de forfaits, nieve en los Alpes, garantía de Nvidia, ley de exportación de chips y capex de Alphabet/Microsoft" });
+NEWS_DAYS.push({ d: "2026-12-30", n: 20, title: "Calendario WSL 2027, Perth y Cactus Surf Park, visitas de Alterra/Vail, forfaits Ikon/Epic, controles de Nvidia y préstamo de Oracle" });
