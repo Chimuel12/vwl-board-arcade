@@ -43,3 +43,4 @@ NEWS_DAYS.push({ d: "2026-12-27", n: 20, title: "Austin Surf Club y Palm Valley,
 NEWS_DAYS.push({ d: "2026-12-28", n: 20, title: "Surf Lakes, Wild Waves, empleo en wave pools, ES48 en Búzios, Redondo Beach, forfaits, Epic/Ikon y antimonopolio, Nvidia y SpaceX/Bloom" });
 NEWS_DAYS.push({ d: "2026-12-29", n: 20, title: "Hurley/O5 Group y Nike (Q2), Brasil Surfe Clube, Magic Pass y precios de forfaits, nieve en los Alpes, garantía de Nvidia, ley de exportación de chips y capex de Alphabet/Microsoft" });
 NEWS_DAYS.push({ d: "2026-12-30", n: 20, title: "Calendario WSL 2027, Perth y Cactus Surf Park, visitas de Alterra/Vail, forfaits Ikon/Epic, controles de Nvidia y préstamo de Oracle" });
+NEWS_DAYS.push({ d: "2026-12-31", n: 20, title: "Wellenbecken en Massachusetts, Londres y Palm Desert, forfaits ADAC y Arlberg, nieve en Powder Mountain, ley de chips y Nvidia, centros de datos Bitkom, NRG y gasto en IA" });
