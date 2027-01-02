@@ -45,3 +45,4 @@ NEWS_DAYS.push({ d: "2026-12-29", n: 20, title: "Hurley/O5 Group y Nike (Q2), Br
 NEWS_DAYS.push({ d: "2026-12-30", n: 20, title: "Calendario WSL 2027, Perth y Cactus Surf Park, visitas de Alterra/Vail, forfaits Ikon/Epic, controles de Nvidia y préstamo de Oracle" });
 NEWS_DAYS.push({ d: "2026-12-31", n: 20, title: "Wellenbecken en Massachusetts, Londres y Palm Desert, forfaits ADAC y Arlberg, nieve en Powder Mountain, ley de chips y Nvidia, centros de datos Bitkom, NRG y gasto en IA" });
 NEWS_DAYS.push({ d: "2027-01-01", n: 20, title: "Epic/Ikon Pass, forfaits en Laax y Arlberg, Perth Surf Park, WSL 2027, Micron, inversión en IA, ley de chips y ronda de OpenAI" });
+NEWS_DAYS.push({ d: "2027-01-02", n: 20, title: "Surf Expo, laguna de olas en Madrid, límite de alumnos en Biarritz, forfaits en Sierra Nevada y Alpes, Vail/Alterra, arancel al cobre e IDC sobre precios de móviles" });
